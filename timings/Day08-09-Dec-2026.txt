@@ -1,0 +1,4 @@
+today's learning in AWS:
+    IAM, S3, VPC etc
+
+code practice of day 8
